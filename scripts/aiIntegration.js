@@ -215,7 +215,7 @@ async function findSimilarTagsAggressive(tagNames, provider, settings) {
  * Findet ähnliche Tags für einen Batch
  */
 async function findSimilarTagsBatch(tagNames, provider, settings, aggressive = false) {
-  // Benutzerdefinierter Prompt aus Einstellungen
+  // Custom prompt from settings
   const customInstructions = settings.customPromptSimilar || '';
 
   const prompt = `Du bist ein Assistent zur Tag-Verwaltung in einem E-Mail-Client.
@@ -355,7 +355,7 @@ export async function suggestTagNames(tags, settings) {
  * Schlägt bessere Tag-Namen für einen Batch vor
  */
 async function suggestTagNamesBatch(tagNames, provider, settings) {
-  // Benutzerdefinierter Prompt aus Einstellungen
+  // Custom prompt from settings
   const customInstructions = settings.customPromptRename || '';
 
   const prompt = `Du bist ein Assistent zur Verbesserung von E-Mail-Tags.
@@ -431,7 +431,7 @@ export async function categorizeTags(tags, settings) {
  * Kategorisiert Tags für einen Batch
  */
 async function categorizeTagsBatch(tagNames, provider, settings) {
-  // Benutzerdefinierter Prompt aus Einstellungen
+  // Custom prompt from settings
   const customInstructions = settings.customPromptCategorize || '';
 
   const prompt = `Analysiere diese E-Mail-Tags und kategorisiere sie in sinnvolle Gruppen.
